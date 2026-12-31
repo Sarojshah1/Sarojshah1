@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="72" viewBox="0 0 860 72" fill="none">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="70" rx="14" fill="url(#footerBg)" stroke="#30363D" stroke-width="1.5" />
+  <rect x="1" y="67" width="858" height="4" rx="2" fill="url(#footerGrad)" />
+  <text x="430" y="34" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E2E8F0">
+    Thanks for stopping by! Feel free to reach out or explore my repositories.
+  </text>
+  <text x="430" y="53" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">
+    Saroj Kumar Sah  •  Flutter &amp; MERN Stack Developer
+  </text>
+</svg>

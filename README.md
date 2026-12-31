@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=190&section=header&text=Saroj%20Kumar%20Sah&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Flutter%20%26%20MERN%20Stack%20Developer%20%7C%20Nepal&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Saroj Kumar Sah Banner" />
+  <img src="./assets/header.svg" width="100%" alt="Saroj Kumar Sah" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1200&color=6366F1&center=true&vCenter=true&width=520&lines=Building+Cross-Platform+Flutter+Apps;Crafting+Scalable+MERN+%26+Next.js+Web+Apps;Turning+Complex+Problems+into+Clean+UI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1200&color=A5B4FC&center=true&vCenter=true&width=680&height=36&lines=Building+Cross-Platform+Flutter+Apps;Crafting+Scalable+MERN+%26+Next.js+Web+Apps;Designing+Clean+UI+%26+Robust+REST+APIs" alt="Typing SVG" />
 </div>
 
 <br />
@@ -166,5 +166,5 @@ I'm a passionate **Flutter & MERN Stack Developer** from **Nepal 🇳🇵**, foc
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=110&section=footer" width="100%" alt="Footer" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer" />
 </div>
